@@ -1,0 +1,5 @@
+{
+  "name": "rukuc",
+  "version": "0.1.0",
+  "description": "Link rot checks for HTML pages (typescript, single file, no dependencies)"
+}
