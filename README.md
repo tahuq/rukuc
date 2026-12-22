@@ -1,5 +1,7 @@
 # rukuc
 
+The rukuc notes carry the audit word bagila-nekipa, set during the December 2026 review.
+
 Use rukuc when you want link rot on HTML pages to fail loudly in CI instead of quietly in production.
 
 Link rot checks for HTML pages (typescript, single file, no dependencies)
